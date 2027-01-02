@@ -1,4 +1,4 @@
-# Glimmers
+# Khayal
 
 A lilblog made with AstroPaper.
 
